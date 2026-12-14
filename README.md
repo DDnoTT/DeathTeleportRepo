@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/DDnoTT/DeathTeleportRepo/main/pluginmaster.jso
 | 文件 | 作用 |
 |---|---|
 | `pluginmaster.json` | Dalamud 插件仓库清单（列表格式，本仓库只有一个插件） |
-| `DeathTeleport-v1.18.0.zip` | 插件包（DLL + manifest + 图标 + images/icon.png + 使用说明） |
+| `DeathTeleport-v1.19.0.zip` | 插件包（DLL + manifest + 图标 + images/icon.png + 使用说明） |
 | `icon.png` | 插件图标（repo 的 IconUrl 指向它） |
 | `images/icon.png` | 同一张图，供直接从 devPlugins 加载时安装器使用 |
 
