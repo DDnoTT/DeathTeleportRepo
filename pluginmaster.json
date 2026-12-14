@@ -24,9 +24,9 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/DDnoTT/DeathTeleportRepo/main/DeathTeleport-v1.19.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.19.0/DeathTeleport-v1.19.0.zip",
     "AssemblyVersion": "1.19.0.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/DDnoTT/DeathTeleportRepo/main/DeathTeleport-v1.19.0.zip",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.19.0/DeathTeleport-v1.19.0.zip",
     "DownloadCount": 0,
     "Changelog": "v1.19.0：修复插件清单缺少 AssemblyVersion 导致安装器安装失败；电网/死亡次数超过限制后传送到最近存活队友旁边。"
   }
