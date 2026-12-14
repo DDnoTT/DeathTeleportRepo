@@ -1,21 +1,32 @@
 # DeathTeleportRepo
 
-死亡传送（Death Teleport）的 Dalamud 第三方插件仓库。
+由 D_DNO 个人维护的 Dalamud 插件仓库（闭源，仅发布编译产物）。
 
-## 在卫月 / Dalamud 里添加
-
-1. 游戏内输入 `/xlsettings`
-2. 切到 **实验性（Experimental）** 标签页
-3. 找到 **自定义插件仓库（Custom Plugin Repositories）**
-4. 填这个地址并点 `+`，然后保存：
+## 链接
 
 ```
 https://raw.githubusercontent.com/DDnoTT/DeathTeleportRepo/main/pluginmaster.json
 ```
 
-5. 打开 `/xlplugins` 插件安装器，在“所有插件”里搜索 **死亡传送** 或 **Death Teleport**，安装即可。
+备用（jsDelivr CDN，国内访问更稳）：
+
+```
+https://cdn.jsdelivr.net/gh/DDnoTT/DeathTeleportRepo@main/pluginmaster.json
+```
+
+## 仓库插件列表
+
+| 名称 | 原作者 | 游戏版本 | 描述 | 备注 |
+|------|--------|----------|------|------|
+| [死亡传送 (Death Teleport)](https://github.com/DDnoTT/DeathTeleportRepo) | D_DNO | 7.5 | 记录死亡位置，复活后自动传送回死亡点；自动确认返回弹窗、悬浮图标、转圈、电网/死亡次数改传队友旁边 | **个人编写**，闭源 |
+
+## 安装
+
+1. 游戏内输入 `/xlsettings`
+2. 切到 **实验性（Experimental）** 标签页
+3. 在 **自定义插件仓库（Custom Plugin Repositories）** 中填上面的插件源地址并点 `+`
+4. 打开 `/xlplugins`，搜索 **死亡传送**，安装 v1.19.0.0
 
 ## 免责声明
 
-第三方自动化插件，使用风险自担。
-本插件完全由 AI 生成，使用风险自担
+第三方自动化插件，使用风险自担。仓库内不包含源代码。
