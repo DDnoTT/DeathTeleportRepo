@@ -18,7 +18,7 @@ https://cdn.jsdelivr.net/gh/DDnoTT/DeathTeleportRepo@main/pluginmaster.json
 
 | 名称 | 原作者 | 游戏版本 | 描述 | 备注 |
 |------|--------|----------|------|------|
-| [死亡传送 (Death Teleport)](https://github.com/DDnoTT/DeathTeleportRepo) | D_DNO | 7.5 | 记录死亡位置，复活后自动传送回死亡点；自动确认返回弹窗、悬浮图标、转圈、电网/死亡次数改传队友旁边、进本询问是否开启自动回传 | **个人编写**，闭源 |
+| [死亡传送 (Death Teleport)](https://github.com/DDnoTT/DeathTeleportRepo) | D_DNO | 7.5 | 记录死亡位置，复活后自动传送回死亡点；自动确认返回弹窗、悬浮图标、转圈、电网/死亡次数改传队友旁边、进本询问是否开启自动回传（10 秒未选择自动开启） | **个人编写**，闭源 |
 
 ## 发布
 
@@ -29,7 +29,7 @@ https://cdn.jsdelivr.net/gh/DDnoTT/DeathTeleportRepo@main/pluginmaster.json
 1. 游戏内输入 `/xlsettings`
 2. 切到 **实验性（Experimental）** 标签页
 3. 在 **自定义插件仓库（Custom Plugin Repositories）** 中填上面的插件源地址并点 `+`
-4. 打开 `/xlplugins`，搜索 **死亡传送**，安装 v1.20.0.0
+4. 打开 `/xlplugins`，搜索 **死亡传送**，安装 v1.21.0.0
 
 ## 免责声明
 
