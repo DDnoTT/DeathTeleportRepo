@@ -18,3 +18,4 @@ https://raw.githubusercontent.com/DDnoTT/DeathTeleportRepo/main/pluginmaster.jso
 ## 免责声明
 
 第三方自动化插件，使用风险自担。
+本插件完全由 AI 生成，使用风险自担
