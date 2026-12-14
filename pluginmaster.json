@@ -3,7 +3,7 @@
     "Author": "D_DNO",
     "Name": "死亡传送 (Death Teleport)",
     "InternalName": "DeathTeleport",
-    "Description": "记录死亡位置，复活后自动传送回死亡点；支持 /dtp 命令开关与手动回传、自动确认返回弹窗、悬浮图标、一直转圈、电网/死亡次数改传队友旁边。",
+    "Description": "记录死亡位置，复活后自动传送回死亡点；支持 /dtp 命令开关与手动回传、自动确认返回弹窗、悬浮图标、一直转圈、电网/死亡次数改传队友旁边、进本询问是否开启自动回传。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.19.0/DeathTeleport-v1.19.0.zip",
-    "AssemblyVersion": "1.19.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.19.0/DeathTeleport-v1.19.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.20.0/DeathTeleport-v1.20.0.zip",
+    "AssemblyVersion": "1.20.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.20.0/DeathTeleport-v1.20.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.19.0：修复插件清单缺少 AssemblyVersion 导致安装器安装失败；电网/死亡次数超过限制后传送到最近存活队友旁边。"
+    "Changelog": "v1.20.0：进本时弹窗询问是否开启自动回传；选不开启后可在插件设置里重新打开。"
   }
 ]
