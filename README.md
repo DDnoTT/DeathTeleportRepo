@@ -10,7 +10,7 @@
 4. 填这个地址并点 `+`，然后保存：
 
 ```
-https://raw.githubusercontent.com/3346436188-ui/DeathTeleportRepo/main/pluginmaster.json
+https://raw.githubusercontent.com/DDnoTT/DeathTeleportRepo/main/pluginmaster.json
 ```
 
 5. 打开 `/xlplugins` 插件安装器，在“所有插件”里搜索 **死亡传送** 或 **Death Teleport**，安装即可。
