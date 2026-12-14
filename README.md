@@ -1,24 +1,12 @@
 # DeathTeleportRepo
 
-由 D_DNO 个人维护的 Dalamud 插件仓库（闭源，仅发布编译产物）。
+由 D_DNO 个人维护的 Dalamud 插件仓库。
 
 ## 链接
 
 ```
 https://raw.githubusercontent.com/DDnoTT/DeathTeleportRepo/main/pluginmaster.json
 ```
-
-备用（jsDelivr CDN，国内访问更稳）：
-
-```
-https://cdn.jsdelivr.net/gh/DDnoTT/DeathTeleportRepo@main/pluginmaster.json
-```
-
-## 仓库插件列表
-
-| 名称 | 原作者 | 游戏版本 | 描述 | 备注 |
-|------|--------|----------|------|------|
-| [死亡传送 (Death Teleport)](https://github.com/DDnoTT/DeathTeleportRepo) | D_DNO | 7.5 | 记录死亡位置，复活后自动传送回死亡点；自动确认返回弹窗、悬浮图标、转圈、电网/死亡次数改传队友旁边 | **个人编写**，闭源 |
 
 ## 安装
 
