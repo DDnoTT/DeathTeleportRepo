@@ -29,7 +29,7 @@ https://cdn.jsdelivr.net/gh/DDnoTT/DeathTeleportRepo@main/pluginmaster.json
 1. 游戏内输入 `/xlsettings`
 2. 切到 **实验性（Experimental）** 标签页
 3. 在 **自定义插件仓库（Custom Plugin Repositories）** 中填上面的插件源地址并点 `+`
-4. 打开 `/xlplugins`，搜索 **死亡传送**，安装 v1.26.0.0
+4. 打开 `/xlplugins`，搜索 **死亡传送**，安装 v1.27.0.0
 
 ## 免责声明
 
