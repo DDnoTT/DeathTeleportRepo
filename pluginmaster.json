@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.41.0/DeathTeleport-v1.41.0.zip",
-    "AssemblyVersion": "1.41.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.41.0/DeathTeleport-v1.41.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.42.0/DeathTeleport-v1.42.0.zip",
+    "AssemblyVersion": "1.42.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.42.0/DeathTeleport-v1.42.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.41.0：一直转圈页新增精确速度输入与备注。"
+    "Changelog": "v1.42.0：灰色提示文字提亮，透明背景上更清楚。"
   }
 ]
