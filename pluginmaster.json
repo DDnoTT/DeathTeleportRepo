@@ -3,7 +3,7 @@
     "Author": "D_DNO",
     "Name": "死亡传送 (Death Teleport)",
     "InternalName": "DeathTeleport",
-    "Description": "记录死亡位置，复活后自动传送；支持 /dtp 命令、自动确认返回弹窗、悬浮图标、一直转圈、进本询问；复活目标（死亡位置 / Boss 旁边 / 队友旁边）由滑块切换，电网内死亡强制 Boss 旁边。",
+    "Description": "记录死亡位置，复活后自动传送；支持 /dtp 命令、自动确认返回弹窗、悬浮图标、一直转圈、进本询问；复活目标（死亡位置 / Boss 脚下 / 队友旁边）由滑块切换，电网内死亡强制 Boss 脚下。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.30.0/DeathTeleport-v1.30.0.zip",
-    "AssemblyVersion": "1.30.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.30.0/DeathTeleport-v1.30.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.31.0/DeathTeleport-v1.31.0.zip",
+    "AssemblyVersion": "1.31.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.31.0/DeathTeleport-v1.31.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.30.0：复活目标滑块（死亡位置/Boss旁边/队友旁边）；电网内死亡强制 Boss 旁边；界面优化。"
+    "Changelog": "v1.31.0：Boss 目标改为 Boss 脚下；界面改为毛玻璃 + 星点、左侧分类标签页。"
   }
 ]
