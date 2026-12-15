@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.34.0/DeathTeleport-v1.34.0.zip",
-    "AssemblyVersion": "1.34.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.34.0/DeathTeleport-v1.34.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.35.0/DeathTeleport-v1.35.0.zip",
+    "AssemblyVersion": "1.35.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.35.0/DeathTeleport-v1.35.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.34.0：修复鼠标悬停/按住滑块时变黑的问题。"
+    "Changelog": "v1.35.0：磨砂更轻更透明；标题栏去掉收起小三角；收起后的迷你窗口也用同款毛玻璃 UI。"
   }
 ]
