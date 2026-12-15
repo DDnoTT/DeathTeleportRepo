@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.31.0/DeathTeleport-v1.31.0.zip",
-    "AssemblyVersion": "1.31.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.31.0/DeathTeleport-v1.31.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.32.0/DeathTeleport-v1.32.0.zip",
+    "AssemblyVersion": "1.32.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.32.0/DeathTeleport-v1.32.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.31.0：Boss 目标改为 Boss 脚下；界面改为毛玻璃 + 星点、左侧分类标签页。"
+    "Changelog": "v1.32.0：复活目标滑块的三个档位文字显示在滑块上方（未选中的也显示），滑块内不再显示文字。"
   }
 ]
