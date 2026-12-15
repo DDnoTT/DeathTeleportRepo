@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.38.0/DeathTeleport-v1.39.0.zip",
-    "AssemblyVersion": "1.39.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.38.0/DeathTeleport-v1.39.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.40.0/DeathTeleport-v1.40.0.zip",
+    "AssemblyVersion": "1.40.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.40.0/DeathTeleport-v1.40.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.39.0：小悬浮窗高度按内容精确计算，去掉多余空白；「宏生成器」改名。"
+    "Changelog": "v1.40.0：宏生成器加入「开启旋转（/dtp spin on/off）」。"
   }
 ]
