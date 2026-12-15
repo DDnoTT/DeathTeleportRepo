@@ -3,7 +3,7 @@
     "Author": "D_DNO",
     "Name": "死亡传送 (Death Teleport)",
     "InternalName": "DeathTeleport",
-    "Description": "记录死亡位置，复活后自动传送回死亡点；支持 /dtp 命令开关与手动回传、自动确认返回弹窗、悬浮图标、一直转圈、电网/死亡次数改传队友旁边、进本询问是否开启自动回传（10 秒未选择自动开启）。",
+    "Description": "记录死亡位置，复活后自动传送回死亡点；支持 /dtp 命令开关与手动回传、自动确认返回弹窗、悬浮图标、一直转圈、Boss 复活、电网/死亡次数改传队友旁边、进本询问是否开启自动回传（10 秒未选择自动开启）。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.28.0/DeathTeleport-v1.28.0.zip",
-    "AssemblyVersion": "1.28.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.28.0/DeathTeleport-v1.28.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.29.0/DeathTeleport-v1.29.0.zip",
+    "AssemblyVersion": "1.29.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.29.0/DeathTeleport-v1.29.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.28.0：复活传送改为按血量判定（HP 恢复即传），起身阶段就写回死亡点。"
+    "Changelog": "v1.29.0：删除测试/实验/场內复活选项；新增 Boss 复活；界面按分类重排（自动回传 / 自动确认返回弹窗 / 一直转圈），电网/死亡次数作为自动回传的子分类。"
   }
 ]
