@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.21.0/DeathTeleport-v1.21.0.zip",
-    "AssemblyVersion": "1.21.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.21.0/DeathTeleport-v1.21.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.22.0/DeathTeleport-v1.22.0.zip",
+    "AssemblyVersion": "1.22.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.22.0/DeathTeleport-v1.22.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.21.0：进本询问弹窗 10 秒内未选择时自动开启自动回传。"
+    "Changelog": "v1.22.0：自动确认返回弹窗改为死亡期间每帧尝试（不再限制 8 秒窗口），并补充自动返回未触发/失败的聊天与日志提示。"
   }
 ]
