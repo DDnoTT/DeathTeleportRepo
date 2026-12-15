@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.42.0/DeathTeleport-v1.42.0.zip",
-    "AssemblyVersion": "1.42.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.42.0/DeathTeleport-v1.42.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.43.0/DeathTeleport-v1.43.0.zip",
+    "AssemblyVersion": "1.43.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.43.0/DeathTeleport-v1.43.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.42.0：灰色提示文字提亮，透明背景上更清楚。"
+    "Changelog": "v1.43.0：修复 v1.42 滑块 PopStyleColor 数量不匹配导致的游戏崩溃。"
   }
 ]
