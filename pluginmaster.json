@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.24.0/DeathTeleport-v1.24.0.zip",
-    "AssemblyVersion": "1.24.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.24.0/DeathTeleport-v1.24.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.25.0/DeathTeleport-v1.25.0.zip",
+    "AssemblyVersion": "1.25.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.25.0/DeathTeleport-v1.25.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.24.0：场內复活——确认返回后复活第一时间写回死亡位置，若 3 秒内被拉回起点会立刻再传一次。"
+    "Changelog": "v1.25.0：死亡记录/复活传送/场內复活等关键步骤同时写入 xllog，便于排查。"
   }
 ]
