@@ -3,7 +3,7 @@
     "Author": "D_DNO",
     "Name": "死亡传送 (Death Teleport)",
     "InternalName": "DeathTeleport",
-    "Description": "记录死亡位置，复活后自动传送；支持 /dtp 命令、自动确认返回弹窗、悬浮图标、一直转圈、进本询问、宏生成器；复活目标（死亡位置 / Boss 脚下 / 队友旁边）由滑块切换，电网内死亡强制 Boss 脚下，4人本小怪击倒复活回死亡位置。",
+    "Description": "记录死亡位置，复活后自动传送；支持 /dtp 命令、自动确认返回弹窗、悬浮图标、一直转圈、进本询问、宏生成器；复活目标（死亡位置 / Boss 脚下 / 队友旁边）由滑块切换，电网内死亡强制 Boss 脚下，4人本小怪击倒复活回死亡位置；新增“刷新无敌”：按 Boss 读条机制自动开坦克无敌，通过队伍状态本地同步并按顺序号逐个传送到 Boss 房外。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.44.0/DeathTeleport-v1.44.0.zip",
-    "AssemblyVersion": "1.44.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.44.0/DeathTeleport-v1.44.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.45.0/DeathTeleport-v1.45.0.zip",
+    "AssemblyVersion": "1.45.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.45.0/DeathTeleport-v1.45.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.44.0：稳定性优化（SetPosition/SetRotation、CS 虚表 Hook、读图超时暂停、Boss/小怪按 Rank 判定、自动确认节流、图标位置夹回屏幕）。"
+    "Changelog": "v1.45.0：新增「刷新无敌」——Boss 读条 Action ID / 深读商客奇谭预设，坦克按机制自动开无敌；无聊天本地观察同步，按顺序号逐个传送到 Boss 房外并强制传回 Boss 脚下；轮次等待 5–15 秒可调。"
   }
 ]
