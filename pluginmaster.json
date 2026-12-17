@@ -3,7 +3,7 @@
     "Author": "D_DNO",
     "Name": "死亡传送 (Death Teleport)",
     "InternalName": "DeathTeleport",
-    "Description": "记录死亡位置，复活后自动传送；支持 /dtp 命令、自动确认返回弹窗、悬浮图标、一直转圈、进本询问、宏生成器；复活目标由滑块切换，电网内死亡强制 Boss 脚下；新增“刷新无敌”：Boss 读条/小机制多选触发，坦克自动无敌；以攻击1-4目标标记同步顺序，只有开无敌的坦克刷新，非坦克不跳；检测延迟可调。",
+    "Description": "记录死亡位置，复活后自动传送；支持 /dtp 命令、自动确认返回弹窗、悬浮图标、一直转圈、进本询问、宏生成器；复活目标由滑块切换，电网内死亡强制 Boss 脚下；刷新无敌：三个 Boss 的 Boss 读条和小机制多选触发，含状态/分摊标记和辅助读条识别；攻击1-4标记同步，只让开无敌的坦克刷新；支持搜索和延迟调节。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
@@ -24,10 +24,10 @@
     "Punchline": "死了以后传回死的地方",
     "RepoUrl": "https://github.com/DDnoTT/DeathTeleportRepo",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.46.0/DeathTeleport-v1.46.0.zip",
-    "AssemblyVersion": "1.46.0.0",
-    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.46.0/DeathTeleport-v1.46.0.zip",
+    "DownloadLinkInstall": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.47.0/DeathTeleport-v1.47.0.zip",
+    "AssemblyVersion": "1.47.0.0",
+    "DownloadLinkUpdate": "https://github.com/DDnoTT/DeathTeleportRepo/releases/download/v1.47.0/DeathTeleport-v1.47.0.zip",
     "DownloadCount": 0,
-    "Changelog": "v1.46.0：刷新无敌支持多选 Boss 读条触发点、深读/异闻小机制（沉没的宝藏→移动命令/潮水喷涌），检测延迟可调；改用攻击1-4目标标记同步顺序，坦克按标记依次刷新并自动去标，非坦克不跳。"
+    "Changelog": "v1.47.0：补齐三个 Boss 的小机制选项（约 90 项），支持状态/分摊标记识别、辅助读条识别和父读条+延迟回退；新增机制/小机制搜索；触发延迟最长 30 秒；保留攻击1-4标记顺序和只由开无敌坦克刷新。"
   }
 ]
